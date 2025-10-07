@@ -8,6 +8,7 @@ class KittensController < ApplicationController
 
   # GET /kittens/1 or /kittens/1.json
   def show
+    @kitten = Kitten.find(params[:id])
   end
 
   # GET /kittens/new
@@ -17,6 +18,7 @@ class KittensController < ApplicationController
 
   # GET /kittens/1/edit
   def edit
+    @kitten = Kitten.find(params[:id])
   end
 
   # POST /kittens or /kittens.json
