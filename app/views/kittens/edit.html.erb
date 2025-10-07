@@ -8,5 +8,6 @@
 
 <div>
   <%= link_to "Show this kitten", @kitten %> |
+  <%= button_to "Destroy this kitten", @kitten, method: :delete %> |
   <%= link_to "Back to kittens", kittens_path %>
 </div>
