@@ -1,24 +1,11 @@
-# README
+# Kittens API
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a basic project that sets up a rails app to be a data-producing API.
 
-Things you may want to cover:
 
-* Ruby version
+* It should be considered a drill to build a pure vanilla RESTFUL resource.
 
-* System dependencies
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
+* It doesn't wotk with an external API.
 
 * ...
